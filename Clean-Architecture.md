@@ -1,5 +1,22 @@
 # Introdução
 
+## Arquitetura Geral
+
+1. API Gateway:
+
+* Ponto de entrada único para todas as requisições do cliente.
+* Autenticação, autorização, rate limiting, roteamento e agregação de respostas.
+
+2. Orquestrador:
+
+* Gerencia a lógica de negócios e o fluxo de trabalho entre os diferentes serviços.
+* Lida com transações distribuídas, consistência de dados e tratamento de falhas.
+
+3. APIs de CRUD:
+
+* APIs específicas para gerenciar dados de médicos, consultas e pacientes.
+* Cada API é responsável por operações de Create, Read, Update e Delete para suas respectivas entidades.
+
 ## Uso de Pub/Sub para Orquestração
 Pub/Sub pode ser utilizado para orquestrar o processo de agendamento de consultas, permitindo uma maior escalabilidade e desacoplamento dos componentes do sistema. Aqui está como você pode integrá-lo:
 
