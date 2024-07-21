@@ -11,15 +11,15 @@
 
 ## Linguagem Ubíqua
 #### Paciente / Patient
----------------------
+Um indivíduo que está buscando cuidados médicos e se cadastra no sistema para agendar e gerenciar suas consultas. O paciente pode ter informações pessoais, como nome, data de nascimento, endereço e histórico médico.
 #### Médico / Doctor
----------------------
+Um profissional de saúde registrado no sistema que oferece consultas e tratamento. O médico possui informações como nome, especialidade, horários disponíveis e credenciais.
 #### Consulta / Appointment
----------------------
+Um evento agendado onde um paciente se encontra com um médico para receber atendimento médico. A consulta pode incluir detalhes como data, hora, duração, motivo da consulta e notas do médico.
 #### CRM
----------------------
+O número de registro profissional do médico. Esse número é utilizado para identificar e validar o médico em sistemas de saúde, garantindo que ele esteja devidamente registrado e autorizado a oferecer serviços médicos.
 #### Agenda / Schedule
----------------------
+Um calendário que exibe os horários disponíveis e os compromissos agendados dos médicos. A agenda ajuda a gerenciar e coordenar as consultas, evitando conflitos de horário e permitindo a organização eficiente dos atendimentos.
 #### Status
 É o estado atual da consulta. O status de uma consulta pode ser: Aguardando Confirmação, Agendada, Cancelada, Finalizada.
 #### Pagamento / Payment
