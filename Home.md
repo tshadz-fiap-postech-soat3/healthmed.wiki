@@ -43,17 +43,17 @@ Para viabilizar o desenvolvimento de um sistema que esteja em conformidade com a
 # MVP
 
 1. Desenho da Solução MVP
-*  Diagrama da arquitetura que atenda aos requisitos funcionais e justificativas das escolhas técnicas.
-*  Descrição de como os requisitos não funcionais serão atendidos.
+- [x] Diagrama da arquitetura que atenda aos requisitos funcionais e justificativas das escolhas técnicas.
+- [x] Descrição de como os requisitos não funcionais serão atendidos.
 2. Demonstração da Infraestrutura na Cloud
-*  Mostrando a aplicação funcionando na infraestrutura de nuvem, com exemplos de uso real (como chamadas de API).
+- [x] Mostrando a aplicação funcionando na infraestrutura de nuvem, com exemplos de uso real (como chamadas de API).
 3. Demonstração da Esteira de CI/CD
-*  Explicação e demonstração do pipeline de deploy da aplicação.
+- [x] Explicação e demonstração do pipeline de deploy da aplicação.
 4. Demonstração do MVP
-- [ ] Aplicação executando na nuvem, os itens de 1 a 6 dos requisitos funcionais, contemplando:
-- [ ] Autenticação do Usuário (Médico)
-- [ ] Cadastro/Edição de Horários Disponíveis (Médico)
-- [ ] Aceite ou Recusa de Consultas Médicas (Médico)
-- [ ] Autenticação do Usuário (Paciente)
-- [ ] Busca por Médicos (Paciente)
-- [ ] Agendamento de Consultas (Paciente)
+- [x] Aplicação executando na nuvem, os itens de 1 a 6 dos requisitos funcionais, contemplando:
+- [x] Autenticação do Usuário (Médico)
+- [x] Cadastro/Edição de Horários Disponíveis (Médico)
+- [x] Aceite ou Recusa de Consultas Médicas (Médico)
+- [x] Autenticação do Usuário (Paciente)
+- [x] Busca por Médicos (Paciente)
+- [x] Agendamento de Consultas (Paciente)
